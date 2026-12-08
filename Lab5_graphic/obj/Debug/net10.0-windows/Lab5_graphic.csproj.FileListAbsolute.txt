@@ -16,3 +16,4 @@ C:\Users\Windows 11\source\repos\Lab5_graphic\Lab5_graphic\obj\Debug\net10.0-win
 C:\Users\Windows 11\source\repos\Lab5_graphic\Lab5_graphic\obj\Debug\net10.0-windows\Lab5_graphic.genruntimeconfig.cache
 C:\Users\Windows 11\source\repos\Lab5_graphic\Lab5_graphic\obj\Debug\net10.0-windows\ref\Lab5_graphic.dll
 C:\Users\Windows 11\source\repos\Lab5_graphic\Lab5_graphic\obj\Debug\net10.0-windows\Lab5_gra.A628CBE6.Up2Date
+C:\Users\Windows 11\source\repos\Lab5_graphic\Lab5_graphic\obj\Debug\net10.0-windows\Lab5_graphic.sourcelink.json

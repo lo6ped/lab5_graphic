@@ -31,7 +31,7 @@ namespace Lab5
 
         public Lab5Form()
         {
-            Text = "Лабораторная работа №5 - Компьютерная графика";
+            Text = "LAB5_Maksimenko";
             Size = new Size(1100, 700);
             MinimumSize = new Size(850, 550);
             StartPosition = FormStartPosition.CenterScreen;

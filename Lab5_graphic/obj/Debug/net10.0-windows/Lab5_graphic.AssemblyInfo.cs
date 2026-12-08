@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab5_graphic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43496b9fe836322d02dde7237130b8e9acf93d09")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab5_graphic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab5_graphic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
