@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{959BF1B8-4BA4-436A-9F63-24A191D4CB43}|Lab5_graphic\\Lab5_graphic.csproj|c:\\users\\windows 11\\source\\repos\\lab5_graphic\\lab5_graphic\\lab5form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{959BF1B8-4BA4-436A-9F63-24A191D4CB43}|Lab5_graphic\\Lab5_graphic.csproj|solutionrelative:lab5_graphic\\lab5form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{959BF1B8-4BA4-436A-9F63-24A191D4CB43}|Lab5_graphic\\Lab5_graphic.csproj|c:\\users\\windows 11\\source\\repos\\lab5_graphic\\lab5_graphic\\lab5_graphic.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{959BF1B8-4BA4-436A-9F63-24A191D4CB43}|Lab5_graphic\\Lab5_graphic.csproj|solutionrelative:lab5_graphic\\lab5_graphic.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{959BF1B8-4BA4-436A-9F63-24A191D4CB43}|Lab5_graphic\\Lab5_graphic.csproj|c:\\users\\windows 11\\source\\repos\\lab5_graphic\\lab5_graphic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{959BF1B8-4BA4-436A-9F63-24A191D4CB43}|Lab5_graphic\\Lab5_graphic.csproj|solutionrelative:lab5_graphic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{959BF1B8-4BA4-436A-9F63-24A191D4CB43}|Lab5_graphic\\Lab5_graphic.csproj|c:\\users\\windows 11\\source\\repos\\lab5_graphic\\lab5_graphic\\lab5form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{959BF1B8-4BA4-436A-9F63-24A191D4CB43}|Lab5_graphic\\Lab5_graphic.csproj|solutionrelative:lab5_graphic\\lab5form.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{959BF1B8-4BA4-436A-9F63-24A191D4CB43}|Lab5_graphic\\Lab5_graphic.csproj|c:\\users\\windows 11\\source\\repos\\lab5_graphic\\lab5_graphic\\lab5form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{959BF1B8-4BA4-436A-9F63-24A191D4CB43}|Lab5_graphic\\Lab5_graphic.csproj|solutionrelative:lab5_graphic\\lab5form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab5_graphic",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\Lab5_graphic\\Lab5_graphic.csproj",
+              "RelativeDocumentMoniker": "Lab5_graphic\\Lab5_graphic.csproj",
+              "ToolTip": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\Lab5_graphic\\Lab5_graphic.csproj",
+              "RelativeToolTip": "Lab5_graphic\\Lab5_graphic.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-08T14:16:51.197Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Lab5_graphic"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\Lab5_graphic\\Program.cs",
+              "RelativeDocumentMoniker": "Lab5_graphic\\Program.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\Lab5_graphic\\Program.cs",
+              "RelativeToolTip": "Lab5_graphic\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:11:16.508Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Lab5Form.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\Lab5_graphic\\Lab5Form.Designer.cs",
+              "RelativeDocumentMoniker": "Lab5_graphic\\Lab5Form.Designer.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\Lab5_graphic\\Lab5Form.Designer.cs",
+              "RelativeToolTip": "Lab5_graphic\\Lab5Form.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:10:34.365Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab5Form.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\Lab5_graphic\\Lab5Form.cs",
+              "RelativeDocumentMoniker": "Lab5_graphic\\Lab5Form.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\Lab5_graphic\\Lab5Form.cs",
+              "RelativeToolTip": "Lab5_graphic\\Lab5Form.cs",
+              "ViewState": "AgIAAEABAAAAAAAAAAAQwEcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:10:22.286Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Lab5Form.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\Lab5_graphic\\Lab5Form.cs",
+              "RelativeDocumentMoniker": "Lab5_graphic\\Lab5Form.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\source\\repos\\Lab5_graphic\\Lab5_graphic\\Lab5Form.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Lab5_graphic\\Lab5Form.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:09:18.846Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
